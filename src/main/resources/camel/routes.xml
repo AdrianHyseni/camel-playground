@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns="http://camel.apache.org/schema/spring">
+    <route id="file-mover">
+        <from uri="file:/home/adi/ApacheTutorial/tmp"/>
+        <log message="Header: ${headers}"/>
+        <log message="Body: ${body}"/>
+        <to uri="file:/home/adi/ApacheTutorial/tmp/processed"/>
+    </route>
+</routes>
